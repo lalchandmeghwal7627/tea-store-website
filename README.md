@@ -1,12 +1,15 @@
- <div align="center">
+
+<div align="center">
 
 # 🍵 Two Leaves Tea — Online Tea Store
 
 ### A colorful tea-shopping experience inspired by the Two Leaves Tea brand.
 
-![Project](https://img.shields.io/badge/Project-Tea%20Storefront-343066?style=for-the-badge)
-![Design](https://img.shields.io/badge/Design-Responsive-F57C2C?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-73BC25?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Tea%20Storefront-343066?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Design-Responsive-F57C2C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-73BC25?style=for-the-badge" />
+</p>
 
 </div>
 
@@ -20,16 +23,16 @@ A modern online tea storefront created to showcase a range of teas, matcha, latt
 
 ## ✨ Highlights
 
-- 🎯 **Promotional hero slider** featuring tea and matcha collections.
-- 🛍️ **Best-selling products** displayed in an interactive product carousel.
-- 📦 **Product details** including category, rating, price, image, and description.
-- 🔍 **Tea discovery section** with search-style input and interest tags.
-- ⭐ **Customer reviews** presented in colorful testimonial cards.
-- 🌱 **Tea origins and café partnerships** sections introducing the brand experience.
-- ☕ **Latte blends feature** highlighting barista-style drinks.
-- 📖 **Tea journal** and editorial content area.
-- 📱 **Responsive navigation** with a sticky header and shopping-bag icon.
-- 👥 **About section** introducing the people and purpose behind the blends.
+- **Promotional hero slider** featuring tea and matcha collections.
+- **Best-selling products** displayed in an interactive product carousel.
+- **Product details** including category, rating, price, image, and description.
+- **Tea discovery section** with search-style input and interest tags.
+- **Customer reviews** presented in colorful testimonial cards.
+- **Tea origins and café partnerships** sections introducing the brand experience.
+- **Latte blends feature** highlighting barista-style drinks.
+- **Tea journal** and editorial content area.
+- **Responsive navigation** with a sticky header and shopping-bag icon.
+- **About section** introducing the people and purpose behind the blends.
 
 ---
 
@@ -40,7 +43,7 @@ A modern online tea storefront created to showcase a range of teas, matcha, latt
 | 🏠 Hero | Featured tea collections and promotional messages |
 | 🛍️ Best Sellers | Popular teas, matcha, and latte products |
 | ⭐ Reviews | Customer feedback and featured products |
-| 🌿 Our Origins | Brand story and tea sourcing |
+| 🌱 Our Origins | Brand story and tea sourcing |
 | 🔍 Discover | Explore tea by mood, taste, and preference |
 | ☕ Café Partners | Café and wholesale partner information |
 | 🍵 Our Lattes | Barista-style latte blends |
@@ -121,6 +124,6 @@ This project focuses on the storefront homepage and its visual shopping experien
 
 <div align="center">
 
-### 🍵 Made with ☕ and a love for tea.
+**Made with ☕ and a love for tea.**
 
 </div>
