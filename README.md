@@ -1,11 +1,11 @@
 
 <div align="center">
 
-# 🍵 Two Leaves Tea — Online Tea Store
+<h1>🍵 Two Leaves Tea — Online Tea Store</h1>
 
-### A colorful tea-shopping experience inspired by the Two Leaves Tea brand.
+<h3>A colorful tea-shopping experience inspired by the Two Leaves Tea brand.</h3>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Project-Tea%20Storefront-343066?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Design-Responsive-F57C2C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Completed-73BC25?style=for-the-badge" />
@@ -14,6 +14,7 @@
 </div>
 
 ---
+
 
 ## 🌿 About the Project
 
