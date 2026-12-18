@@ -1,4 +1,4 @@
-    <div align="center">
+ <div align="center">
 
 # 🍵 Two Leaves Tea — Online Tea Store
 
@@ -16,32 +16,38 @@
 
 A modern online tea storefront created to showcase a range of teas, matcha, latte blends, and tea gift collections. The homepage brings together product highlights, customer reviews, tea discovery sections, café partnerships, and stories from the tea community in one welcoming shopping experience.
 
+---
+
 ## ✨ Highlights
 
-- **Promotional hero slider** featuring tea and matcha collections.
-- **Best-selling products** displayed in an interactive product carousel.
-- **Product details** including category, rating, price, image, and description.
-- **Tea discovery section** with search-style input and interest tags.
-- **Customer reviews** presented in colorful testimonial cards.
-- **Tea origins and café partnerships** sections introducing the brand experience.
-- **Latte blends feature** highlighting barista-style drinks.
-- **Tea journal** and editorial content area.
-- **Responsive navigation** with a sticky header and shopping-bag icon.
-- **About section** introducing the people and purpose behind the blends.
+- 🎯 **Promotional hero slider** featuring tea and matcha collections.
+- 🛍️ **Best-selling products** displayed in an interactive product carousel.
+- 📦 **Product details** including category, rating, price, image, and description.
+- 🔍 **Tea discovery section** with search-style input and interest tags.
+- ⭐ **Customer reviews** presented in colorful testimonial cards.
+- 🌱 **Tea origins and café partnerships** sections introducing the brand experience.
+- ☕ **Latte blends feature** highlighting barista-style drinks.
+- 📖 **Tea journal** and editorial content area.
+- 📱 **Responsive navigation** with a sticky header and shopping-bag icon.
+- 👥 **About section** introducing the people and purpose behind the blends.
+
+---
 
 ## 🖥️ Website Sections
 
 | Section | What it showcases |
-|---|---|
-| Hero | Featured tea collections and promotional messages |
-| Best Sellers | Popular teas, matcha, and latte products |
-| Reviews | Customer feedback and featured products |
-| Our Origins | Brand story and tea sourcing |
-| Discover | Explore tea by mood, taste, and preference |
-| Café Partners | Café and wholesale partner information |
-| Our Lattes | Barista-style latte blends |
-| Tea Journal | Recipes, culture, and tea inspiration |
-| About Us | The people, places, and purpose behind the brand |
+|:---|:---|
+| 🏠 Hero | Featured tea collections and promotional messages |
+| 🛍️ Best Sellers | Popular teas, matcha, and latte products |
+| ⭐ Reviews | Customer feedback and featured products |
+| 🌿 Our Origins | Brand story and tea sourcing |
+| 🔍 Discover | Explore tea by mood, taste, and preference |
+| ☕ Café Partners | Café and wholesale partner information |
+| 🍵 Our Lattes | Barista-style latte blends |
+| 📖 Tea Journal | Recipes, culture, and tea inspiration |
+| 👥 About Us | The people, places, and purpose behind the brand |
+
+---
 
 ## 📁 Project Structure
 
@@ -77,24 +83,35 @@ A modern online tea storefront created to showcase a range of teas, matcha, latt
 └── vite.config.js
 ```
 
+---
+
 ## 🚀 Run Locally
 
-1. Clone this repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-2. Open the project folder:
-   ```bash
-   cd "6 Assignment"
-   ```
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
+**1. Clone this repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+**2. Open the project folder**
+
+```bash
+cd "6 Assignment"
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+---
 
 ## 📌 Project Note
 
@@ -104,7 +121,6 @@ This project focuses on the storefront homepage and its visual shopping experien
 
 <div align="center">
 
-**Made with ☕ and a love for tea.**
+### 🍵 Made with ☕ and a love for tea.
 
 </div>
-

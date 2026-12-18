@@ -1,10 +1,11 @@
 import { useState } from "react";
-import {
-    FaFacebookF,
-    FaInstagram,
-    FaLinkedinIn,
-} from "react-icons/fa";
+import { FaInstagram, FaLinkedinIn, } from "react-icons/fa";
 import { IoIosArrowUp } from "react-icons/io";
+import { BsTwitterX } from "react-icons/bs";
+
+
+
+
 
 const footerLinks = [
     {
@@ -109,20 +110,30 @@ const Footer = () => {
                 {/* Social Icons */}
 
                 <div className="flex justify-end gap-5 mt-10">
-
                     {[
-                        <FaFacebookF />,
-                        <FaInstagram />,
-                        <FaLinkedinIn />,
-                    ].map((icon, i) => (
-                        <div
+                        {
+                            icon: <BsTwitterX />,
+                            link: "https://x.com/Lalchand7627",
+                        },
+                        {
+                            icon: <FaInstagram />,
+                            link: "https://www.instagram.com/codewithlala1",
+                        },
+                        {
+                            icon: <FaLinkedinIn />,
+                            link: "https://www.linkedin.com/in/lal-chand-meghwal-b259aa455/",
+                        },
+                    ].map((item, i) => (
+                        <a
                             key={i}
-                            className="w-14 h-14 rounded-full border border-black flex items-center justify-center text-2xl cursor-pointer hover:bg-[#2E2A64] hover:text-white transition"
+                            href={item.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-10 h-10 rounded-full border border-black flex items-center justify-center text-xl cursor-pointer hover:bg-[#2E2A64] hover:text-white transition"
                         >
-                            {icon}
-                        </div>
+                            {item.icon}
+                        </a>
                     ))}
-
                 </div>
 
             </div>
@@ -179,7 +190,7 @@ const Footer = () => {
                                 <div className="border-b pb-2  border-gray-400 " >
 
 
-                                    <h3 onClick={() => setFaq( faq ==  i ? null : i )} className="  text-xl text-white  cursor-pointer     font-semibold  flex justify-between items-center px-1 ">
+                                    <h3 onClick={() => setFaq(faq == i ? null : i)} className="  text-xl text-white  cursor-pointer     font-semibold  flex justify-between items-center px-1 ">
                                         {item.title}
 
 
